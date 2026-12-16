@@ -1,0 +1,13 @@
+name = "Mekanism: Mekalights"
+filename = "mekalights-1.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xuxNY5uI/versions/VnDTYCLL/mekalights-1.2.4.jar"
+hash-format = "sha512"
+hash = "517689ded5f0a3df992b2461414852df34e7863607ef8bb52e8366a54616152712fc4bfeb6013cfcc1856fb825af9e0fc9cce081143ff4d45831657e14c50982"
+
+[update]
+[update.modrinth]
+mod-id = "xuxNY5uI"
+version = "VnDTYCLL"

@@ -1,0 +1,13 @@
+name = "Enchanted duplication"
+filename = "Enchanted duplication-forge_1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "21550e4e1876fcf0175276b1fa2434a86bf721ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5069171
+project-id = 933289

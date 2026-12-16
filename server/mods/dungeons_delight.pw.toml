@@ -1,0 +1,13 @@
+name = "Dungeon's Delight"
+filename = "forge-dungeonsdelight-1.20.1-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qPfNr476/versions/FZuE5UIY/forge-dungeonsdelight-1.20.1-1.3.2.jar"
+hash-format = "sha512"
+hash = "0a9c9b66cd18c336ca702b05f0a2f944705f3cd5b3800580bd5d2cd67104b244ca099f2c734f75eabd342b5a3b17ed172a93c3f97fa0276cbd0646ac845ea5de"
+
+[update]
+[update.modrinth]
+mod-id = "qPfNr476"
+version = "FZuE5UIY"

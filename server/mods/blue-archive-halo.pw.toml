@@ -1,0 +1,13 @@
+name = "Blue Archive Halo"
+filename = "blue-archive-halo-1.2.2-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rtLQjYeH/versions/ySodGiOk/blue-archive-halo-1.2.2-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "d5580d1d72a9beb1ff662688eb5e529498f89899a397d380f9eb78934d35142bc6861408d0dfe2962b3d6ff23ed07afb6ab53036780943564c00fc8427ae8e61"
+
+[update]
+[update.modrinth]
+mod-id = "rtLQjYeH"
+version = "ySodGiOk"

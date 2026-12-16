@@ -1,0 +1,13 @@
+name = "[Tacz] Slings"
+filename = "taczslings-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YqHdlLyl/versions/1lKKwlKU/taczslings-2.0.1.jar"
+hash-format = "sha512"
+hash = "ecb8449f9cf1cdda6c6a4bbeaf0318e0167cd7866da9574b9790b90464cc7686cb74287d68aa7f594ac460979cb45e7db599100dbc17760df224c28e6be7bc5e"
+
+[update]
+[update.modrinth]
+mod-id = "YqHdlLyl"
+version = "1lKKwlKU"

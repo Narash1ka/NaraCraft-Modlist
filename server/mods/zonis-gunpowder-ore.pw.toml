@@ -1,0 +1,13 @@
+name = "Zoni's Gunpowder Ore"
+filename = "gunpowderore-2.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2DWn3ogI/versions/ZGnYLiYc/gunpowderore-2.1-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "eddc5518e1901c8640dd7858e51a7452472a23bbc4756fc22abbf213755a5d4b8d68e2bcb555469d64342945044bdcddf46be90ac943cb04b9a59ebaac2a697f"
+
+[update]
+[update.modrinth]
+mod-id = "2DWn3ogI"
+version = "ZGnYLiYc"

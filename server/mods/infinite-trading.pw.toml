@@ -1,0 +1,13 @@
+name = "Infinite Trading"
+filename = "infinitetrading-1.20.1-6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/U3eoZT3o/versions/mtBSYCGz/infinitetrading-1.20.1-6.0.jar"
+hash-format = "sha512"
+hash = "0318eb692ea9938b17b794277eeaa005117f9fb08e753ef89ac7e9a7f15772f3d61df05bd84292da849e0ffac7572e9e7ce08f47f990d7b303624a833989f65b"
+
+[update]
+[update.modrinth]
+mod-id = "U3eoZT3o"
+version = "mtBSYCGz"

@@ -1,0 +1,13 @@
+name = "MCPitanLib"
+filename = "mcpitanlib-3.6.6-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uNRoUnGT/versions/fo9wATmv/mcpitanlib-3.6.6-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "cd174ff998ea639f33514229744112e3982c291fcc67c811e716342f0f512d9c2b68929838b68efcec3e53ec3142adb123bd3f3c9175ecee66afe172b9bd327e"
+
+[update]
+[update.modrinth]
+mod-id = "uNRoUnGT"
+version = "fo9wATmv"

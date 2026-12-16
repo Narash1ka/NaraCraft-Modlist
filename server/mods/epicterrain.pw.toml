@@ -1,0 +1,13 @@
+name = "Epic Terrain"
+filename = "epicterrain-0.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7qSJGSHp/versions/yaxILtJo/epicterrain-0.2.5.jar"
+hash-format = "sha512"
+hash = "9ac407c902aec664ba120b71c6508baceae9a0769695dc8a6acffbf714266f9399b80c9cf5378ec9cb74223f49d8cbfa120c56b202b7998a666dac6102dbd0b4"
+
+[update]
+[update.modrinth]
+mod-id = "7qSJGSHp"
+version = "yaxILtJo"

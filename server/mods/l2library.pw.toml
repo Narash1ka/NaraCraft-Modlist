@@ -1,0 +1,13 @@
+name = "L2 Library"
+filename = "l2library-2.5.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "24d991ef2cef34018061a47bf0e3db6ac32d3041"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9142545
+project-id = 620203

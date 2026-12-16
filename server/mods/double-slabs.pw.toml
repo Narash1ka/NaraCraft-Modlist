@@ -1,0 +1,13 @@
+name = "Double Slabs"
+filename = "doubleslabs-forge-1.20.1-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hcHS5k6e/versions/B3RgpDpk/doubleslabs-forge-1.20.1-0.2.0.jar"
+hash-format = "sha512"
+hash = "fcd75e50b173b519dad31f75d681c9a890977794929ecc912e897d18b726f0ae43d42891d891c067524d2bb72698fd7ad5dc77ae0426ce09c652a6f09903014f"
+
+[update]
+[update.modrinth]
+mod-id = "hcHS5k6e"
+version = "B3RgpDpk"

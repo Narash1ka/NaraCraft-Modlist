@@ -1,0 +1,13 @@
+name = "Drink Beer Refill"
+filename = "drinkbeer-refill-1.20.1-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RZwVw5iA/versions/rOSCLvXP/drinkbeer-refill-1.20.1-1.0.5.jar"
+hash-format = "sha512"
+hash = "f78966887ff311e359cd32dd8113e4c95592dd731cd9e21db4feb9e3fbe36e6e3b1288c19665dade0a3edd139ac97400a3e1b9cbbff99f80a629b20da6b2efd4"
+
+[update]
+[update.modrinth]
+mod-id = "RZwVw5iA"
+version = "rOSCLvXP"

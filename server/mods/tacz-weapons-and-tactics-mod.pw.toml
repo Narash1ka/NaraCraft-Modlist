@@ -1,0 +1,13 @@
+name = "[TaCZ] Weapons and Tactics (Mod)"
+filename = "WaT-0.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1bb658aa981efdbfc9fb9e001b39cbffa84186da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9473803
+project-id = 1411291

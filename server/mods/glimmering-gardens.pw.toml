@@ -1,0 +1,13 @@
+name = "Glimmering Gardens"
+filename = "Glimmering Gardens 1.2.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ubYshTD0/versions/rEjbAqxh/Glimmering%20Gardens%201.2.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "9a257a18906083cc2114c75af96e5b3de17b945a08ac4a0f27045b4060f23af6e1b789de30ee7fafce2503942f24a9eee27bad2879f120e2cb12e5fbc589e92f"
+
+[update]
+[update.modrinth]
+mod-id = "ubYshTD0"
+version = "rEjbAqxh"

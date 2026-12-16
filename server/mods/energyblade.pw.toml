@@ -1,0 +1,13 @@
+name = "SlashBlade: HF Blade"
+filename = "energyblade-1.1.5-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mF03yE53/versions/JRz5GKMq/energyblade-1.1.5-1.20.1.jar"
+hash-format = "sha512"
+hash = "dea9a0faeb75665f22356260873445b8eb9b59fc49d569ba0e3ce205da485f97c912f0fc5a84cf7101f3e086ec73e11e47d5233f6e89b95595d95ef1760433f8"
+
+[update]
+[update.modrinth]
+mod-id = "mF03yE53"
+version = "JRz5GKMq"

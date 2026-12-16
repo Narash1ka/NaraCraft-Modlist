@@ -1,0 +1,13 @@
+name = "The Pillager Legion"
+filename = "the_pillager_legion_-1.7.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e53d2073c7173bc11b4fc0e2915fd67e12f20eb3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6386743
+project-id = 1044969

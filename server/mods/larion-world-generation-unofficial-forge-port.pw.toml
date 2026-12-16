@@ -1,0 +1,13 @@
+name = "Larion World Generation - Unofficial Forge Port"
+filename = "larionforgeport-0.7-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cbe67943c73a0bb807cf58a34206397612daa67d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8610499
+project-id = 1564094

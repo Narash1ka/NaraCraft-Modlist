@@ -1,0 +1,13 @@
+name = "Create: Winery"
+filename = "create_winery-2.0.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zBuk6egG/versions/5H926JU3/create_winery-2.0.3-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "975560b071d271e2dc8a2077ad4649b02424431dbc93f17a88546bec9c7c6635768e1af6446de3b2944fa092e063d44e3b7738a2206a6fa7e3b811bbacbd3ec5"
+
+[update]
+[update.modrinth]
+mod-id = "zBuk6egG"
+version = "5H926JU3"

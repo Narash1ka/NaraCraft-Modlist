@@ -1,0 +1,13 @@
+name = "Delights Now Loading"
+filename = "delights_now_loading-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3335b9ede091106a5b8169a7405198da1f8f619b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7039052
+project-id = 1354173

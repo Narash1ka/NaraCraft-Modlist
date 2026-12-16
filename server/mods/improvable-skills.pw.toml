@@ -1,0 +1,13 @@
+name = "Improvable Skills"
+filename = "ImprovableSkills-1.20.1-20.1.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9fT7HUaI/versions/1AfCpWmc/ImprovableSkills-1.20.1-20.1.13.jar"
+hash-format = "sha512"
+hash = "3b6704c83b82e9f045e5068ada51e917c112b294b7440a351a845bd8ca4aa740c7b774fcf79be81e54cb1411f3a793ddbc258865e77899d3d7ac179388b00427"
+
+[update]
+[update.modrinth]
+mod-id = "9fT7HUaI"
+version = "1AfCpWmc"

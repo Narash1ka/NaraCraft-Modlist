@@ -1,0 +1,13 @@
+name = "TaCZ Enchantments Overhaul"
+filename = "tacz_eo-1.2.1+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XxCO0Ise/versions/qA5GL21p/tacz_eo-1.2.1%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "66de0d50bde07bddc5602c6520cd193e7f6432a5069f31cc51256d3056ac83f029831e5a886c639681607015ad184eedaa3e8da748604719744eb412da347143"
+
+[update]
+[update.modrinth]
+mod-id = "XxCO0Ise"
+version = "qA5GL21p"

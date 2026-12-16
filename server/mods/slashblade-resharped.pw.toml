@@ -1,0 +1,13 @@
+name = "SlashBlade:Resharped"
+filename = "SlashBladeResharped-1.20.1-1.9.65.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8T53F0sy/versions/pdMMavGH/SlashBladeResharped-1.20.1-1.9.65.jar"
+hash-format = "sha512"
+hash = "e3a17699d1720a2094fe1ffbc255002fc171e975727a149249445f44cce98fadadc19a17e1c09f09898730f85aef9462329a5182ca9215719af3dd8b0b4169fb"
+
+[update]
+[update.modrinth]
+mod-id = "8T53F0sy"
+version = "pdMMavGH"

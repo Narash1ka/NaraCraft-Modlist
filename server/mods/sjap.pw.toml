@@ -1,0 +1,13 @@
+name = "SlashBladeJapaneseAddonPack"
+filename = "SJAP_Resharpened-1.20.1-1.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UVAZ3yo1/versions/8sQVFT14/SJAP_Resharpened-1.20.1-1.2.16.jar"
+hash-format = "sha512"
+hash = "7c2570ff51648c9b111be68260966e2075a5d12368e73448562fe1941c4e5694025f732012e653213307274625b75302f2d49e844c3baac2b7b558b6535b3f43"
+
+[update]
+[update.modrinth]
+mod-id = "UVAZ3yo1"
+version = "8sQVFT14"

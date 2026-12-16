@@ -1,0 +1,13 @@
+name = "Spice of Life: Classic Edition [1.20.1]"
+filename = "spiceoflife_classic-forge-2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Utos7Mlk/versions/7e9Q3JdX/spiceoflife_classic-forge-2.16.jar"
+hash-format = "sha512"
+hash = "7fe1f479ccf20ee5cfd71bba7ccc0479f81e08a53b5ec91c4b627cb1c57bbdec9b669c281abc3ab4865dc9ccb1103120812e72d240debcd234484f1abb6a1f08"
+
+[update]
+[update.modrinth]
+mod-id = "Utos7Mlk"
+version = "7e9Q3JdX"

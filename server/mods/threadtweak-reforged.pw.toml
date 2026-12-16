@@ -1,0 +1,13 @@
+name = "ThreadTweak Reforged"
+filename = "threadtweak-1.20.1-Forge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4728d35bed34203a35e9054e8eb9a44d47f9c54"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7940199
+project-id = 1274735
