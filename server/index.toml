@@ -41,6 +41,11 @@ hash = "2de33e7d757cfa1108b05247cb59f6db2f08000af824da328322d78cdb7c4c4d"
 metafile = true
 
 [[files]]
+file = "mods/attachment-animations.pw.toml"
+hash = "cfb017c0fe51176c1dd7c97c8211248bae75ccf9932c4a598c78f2ee56eeb5d8"
+metafile = true
+
+[[files]]
 file = "mods/attributefix.pw.toml"
 hash = "1af0f2515f459bc59ac0f489ef94bf2d6e0453e57831d5711c64da695929bde9"
 metafile = true
@@ -78,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/blue-archive-halo.pw.toml"
 hash = "f4546247aaa80e840a6ea79910705027dc096b40fdc8a7063c6e6d0a075349b8"
+metafile = true
+
+[[files]]
+file = "mods/bocchud.pw.toml"
+hash = "8a8d5173c74824a1ae312d7a22e3fc6a5a3312e48f034f2be83ee345e749eda3"
 metafile = true
 
 [[files]]
@@ -356,6 +366,11 @@ hash = "f70fc782534e5e6f220b4cd0f5ef57051eb518a1dfa3695a6b045a24e47b75da"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-surroundings-expanded.pw.toml"
+hash = "19716abc2c6472d3699008515e61cca49beeb05b559932ebdbfb207e9cf3f05d"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-waters-realistic-flowing-rivers.pw.toml"
 hash = "545b044b575f06443bbb83da7f59490eba4b47cf061f1e6e85e3eed2a9e87dea"
 metafile = true
@@ -396,6 +411,11 @@ hash = "44f8e6276c9b5a73987e4b4b43bbeb8bb21c99919d46b01b9569552160828a64"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-celestials-2-shader-support.pw.toml"
+hash = "98db3f32f67b3e8821f87ec517bed4e6fbee84b6f1893908da57ad64affd4b49"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "9275c8b60194b7fa589cbb6fcf44e1cd349899f34dd4e1627c2512b9acfc76a3"
 metafile = true
@@ -403,6 +423,11 @@ metafile = true
 [[files]]
 file = "mods/epicterrain.pw.toml"
 hash = "daac1a44a93a9cc322373372ec714a3849cd8089de378eff5aa439c2e65f2deb"
+metafile = true
+
+[[files]]
+file = "mods/expressive-advanced.pw.toml"
+hash = "f532de186e7a51543808906f8523c2326006ec5ec2c710d27087aa6e018e5432"
 metafile = true
 
 [[files]]
@@ -626,6 +651,11 @@ hash = "2fe01d8046db2246c6df01eedd1fbc7837c08cc6d3b2a9017107ade989e86a28"
 metafile = true
 
 [[files]]
+file = "mods/mafglib.pw.toml"
+hash = "d921175a82cf60e7ebaa7f014f924b77a2f5ace44e81b309dc996c4c55b7455b"
+metafile = true
+
+[[files]]
 file = "mods/mantle.pw.toml"
 hash = "8fab7911c6499975adaf9193d2afc760b8e35159615e506d748df16a236b0592"
 metafile = true
@@ -756,6 +786,11 @@ hash = "e5e76b305f6e8fd611fb70695f42014c62e5f46b926d626eaf5ca0c78e394c5c"
 metafile = true
 
 [[files]]
+file = "mods/oculus.pw.toml"
+hash = "f83b253ca6a8e6f2f847952704da0e1fb00e65cbb10b7c9cb15d1a1780618da0"
+metafile = true
+
+[[files]]
 file = "mods/ore-excavation.pw.toml"
 hash = "36e108f83d88877071ae676a11595d7805a094be94c93d6424c16224aca6cfde"
 metafile = true
@@ -883,6 +918,11 @@ metafile = true
 [[files]]
 file = "mods/sodium-dynamic-lights.pw.toml"
 hash = "52e499516df34d946be430b4d3bac7c85b662c95103ff272255454adbeebad86"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extras.pw.toml"
+hash = "968e14e9f71820264208b5b9690f58ff7258b06863104c41a7752b1561491cb4"
 metafile = true
 
 [[files]]

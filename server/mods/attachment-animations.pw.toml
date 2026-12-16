@@ -1,0 +1,13 @@
+name = "[TACZ] Attachment Animations"
+filename = "Attachment-Animations1.20.1-1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a0623787558a5d4e244f9456a60ac1e287aedc7a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9204944
+project-id = 1744991
