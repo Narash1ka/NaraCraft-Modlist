@@ -1,12 +1,12 @@
 name = "server"
 author = "admin"
-version = "v3"
+version = "v4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3e12aeb2eb9db476f4cce6cd0341f6deda2aa791aeeef5b87f2f45b71acdd848"
+hash = "fff1ea6b1b3f8ed5c1e8e4309aa64307173d576a59424cb43ac21b5404776052"
 
 [versions]
 forge = "47.4.28"
