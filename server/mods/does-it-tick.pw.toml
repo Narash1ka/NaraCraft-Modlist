@@ -1,6 +1,6 @@
 name = "Does It Tick?"
 filename = "does_it_tick-forge-1.1.4-1.20.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/vmg6jaPW/versions/rijaJD4F/does_it_tick-forge-1.1.4-1.20.1.jar"

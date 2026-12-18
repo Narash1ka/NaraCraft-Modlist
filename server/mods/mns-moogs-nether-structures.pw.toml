@@ -1,6 +1,6 @@
 name = "MNS - Moog's Nether Structures"
 filename = "MoogsNetherStructures-universal-1.20-3.1.0.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/nGUXvjTa/versions/bcwhyj8t/MoogsNetherStructures-universal-1.20-3.1.0.jar"

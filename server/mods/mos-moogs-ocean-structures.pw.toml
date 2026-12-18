@@ -1,6 +1,6 @@
 name = "MOS - Moog's Ocean Structures"
 filename = "MoogsOceanStructures-universal-1.20-1.1.0.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/ZKBkklMv/versions/O1LxGHhC/MoogsOceanStructures-universal-1.20-1.1.0.jar"

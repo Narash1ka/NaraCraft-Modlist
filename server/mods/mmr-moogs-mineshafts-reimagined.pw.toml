@@ -1,6 +1,6 @@
 name = "MMR - Moog's Mineshafts Reimagined"
 filename = "MoogsMineshaftsReimagined-universal-1.20-1.1.0.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/z25hqseO/versions/9dM5WGbU/MoogsMineshaftsReimagined-universal-1.20-1.1.0.jar"

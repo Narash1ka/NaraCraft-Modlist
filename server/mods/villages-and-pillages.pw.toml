@@ -1,6 +1,6 @@
 name = "Villages&Pillages"
 filename = "villagesandpillages-forge-2.0.0+mc1.20.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/klXONLDA/versions/SCYHfAoy/villagesandpillages-forge-2.0.0%2Bmc1.20.1.jar"
